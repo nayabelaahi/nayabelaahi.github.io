@@ -3,213 +3,264 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nayab Elahi — CV</title>
+<title>Nayab Elahi · Information Systems Researcher</title>
+<meta name="description" content="Nayab Elahi: data analytics and project management professional applying to PhD programs in Information Systems. Research on whether text-based measures of human behavior keep their meaning across grammar and machine translation.">
+<meta name="author" content="Nayab Elahi">
+<meta property="og:title" content="Nayab Elahi · Information Systems Researcher">
+<meta property="og:description" content="Does a measure built from text still capture what people meant when meaning is carried by grammar or passes through machine translation?">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#0F151C;
-    --ink-2:#161F29;
-    --paper:#EDE9DE;
-    --paper-dim:#B9C2C7;
-    --teal:#5FA8A0;
-    --gold:#C99A3C;
-    --slate:#7C8593;
-    --line:#2A3742;
+    --ink:#0F151C; --ink-2:#161F29; --paper:#EDE9DE; --paper-dim:#B9C2C7;
+    --teal:#5FA8A0; --gold:#C99A3C; --slate:#7C8593; --line:#2A3742;
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
-  body{
-    margin:0;
-    background:var(--ink);
-    color:var(--paper);
-    font-family:'Inter',sans-serif;
-    line-height:1.6;
-  }
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:'Inter',sans-serif;line-height:1.6;}
   a{color:inherit;}
-  .wrap{max-width:920px;margin:0 auto;padding:0 32px;}
-  .eyebrow{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:12px;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-    color:var(--teal);
-  }
+  .wrap{max-width:940px;margin:0 auto;padding:0 32px;}
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);}
   h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;margin:0;}
+
+  /* NAV */
+  nav.top{position:sticky;top:0;z-index:10;background:rgba(15,21,28,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+  nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:20px;}
+  nav.top .brand{white-space:nowrap;font-family:'Fraunces',serif;font-weight:600;text-decoration:none;font-size:17px;}
+  nav.top ul{list-style:none;display:flex;gap:22px;margin:0;padding:0;overflow-x:auto;}
+  nav.top ul a{font-family:'IBM Plex Mono',monospace;font-size:12px;text-decoration:none;color:var(--paper-dim);white-space:nowrap;}
+  nav.top ul a:hover{color:var(--teal);}
+
   /* HERO */
-  header.hero{
-    padding:90px 0 70px;
-    border-bottom:1px solid var(--line);
-  }
-  header.hero h1{
-    font-size:clamp(40px,6vw,64px);
-    line-height:1.05;
-    letter-spacing:-0.01em;
-  }
-  header.hero .role{
-    font-size:19px;
-    color:var(--paper-dim);
-    margin-top:14px;
-    max-width:560px;
-  }
-  .drift-svg{width:100%;height:120px;margin-top:44px;}
-  .drift-path{
-    fill:none;stroke:var(--teal);stroke-width:2;
-    stroke-dasharray:900;stroke-dashoffset:900;
-    animation:draw 2.2s ease forwards 0.3s;
-  }
-  .drift-path.drift{stroke:var(--gold);opacity:0.85;}
-  @keyframes draw{to{stroke-dashoffset:0;}}
-  @media (prefers-reduced-motion: reduce){
-    .drift-path{animation:none;stroke-dashoffset:0;}
-  }
-  .drift-label{font-family:'IBM Plex Mono',monospace;font-size:11px;fill:var(--slate);}
-  .cta-row{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap;}
-  .btn{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:13px;
-    letter-spacing:0.02em;
-    padding:13px 22px;
-    border-radius:2px;
-    text-decoration:none;
-    display:inline-flex;align-items:center;gap:8px;
-    transition:transform .15s ease, background .15s ease;
-  }
+  header.hero{padding:80px 0 64px;border-bottom:1px solid var(--line);}
+  header.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.05;letter-spacing:-.01em;margin-top:10px;}
+  header.hero .role{font-size:19px;color:var(--paper-dim);margin-top:16px;max-width:640px;}
+  header.hero .question{font-family:'Fraunces',serif;font-size:22px;line-height:1.4;margin-top:28px;max-width:700px;border-left:2px solid var(--gold);padding-left:18px;}
+
+  /* Translation figure */
+  .figure{margin-top:40px;border:1px solid var(--line);background:var(--ink-2);padding:22px 24px;border-radius:2px;}
+  .fig-row{display:grid;grid-template-columns:1fr 40px 1fr;align-items:center;gap:10px;}
+  .fig-src{font-family:'Noto Nastaliq Urdu',serif;font-size:24px;line-height:2.1;direction:rtl;text-align:right;}
+  .fig-arrow{font-family:'IBM Plex Mono',monospace;color:var(--slate);text-align:center;}
+  .fig-out{font-family:'IBM Plex Mono',monospace;font-size:14px;}
+  .fig-out .tag-lost{color:var(--gold);text-decoration:line-through;opacity:0;animation:fade 1s ease forwards 1.2s;}
+  .fig-out .tag-meant{color:var(--teal);}
+  .fig-cap{font-size:13px;color:var(--slate);margin-top:14px;}
+  .fig-cap i{color:var(--paper-dim);}
+  @keyframes fade{to{opacity:1;}}
+  @media (prefers-reduced-motion: reduce){.fig-out .tag-lost{animation:none;opacity:1;}}
+
+  .cta-row{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap;}
+  .btn{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.02em;padding:13px 22px;border-radius:2px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:transform .15s ease,background .15s ease;}
   .btn-primary{background:var(--teal);color:var(--ink);}
   .btn-primary:hover{transform:translateY(-1px);background:#6DBAB2;}
   .btn-ghost{border:1px solid var(--line);color:var(--paper);}
   .btn-ghost:hover{border-color:var(--teal);color:var(--teal);}
 
-  section{padding:64px 0;border-bottom:1px solid var(--line);}
-  section:last-of-type{border-bottom:none;}
+  section{padding:64px 0;border-bottom:1px solid var(--line);scroll-margin-top:56px;}
   section h2{font-size:26px;margin-bottom:28px;}
   section h2 .num{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--slate);font-weight:400;margin-right:12px;}
+  .lede{color:var(--paper-dim);max-width:680px;font-size:16px;margin:0 0 8px;}
 
-  .lede{color:var(--paper-dim);max-width:640px;font-size:16px;}
+  /* Research cards */
+  .cards{display:grid;gap:18px;}
+  .card{border:1px solid var(--line);background:var(--ink-2);padding:24px 26px;border-radius:2px;}
+  .card .meta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--gold);}
+  .card h3{font-size:20px;margin-top:6px;}
+  .card p{color:var(--paper-dim);font-size:14.5px;margin:10px 0 0;}
+  .card ul{color:var(--paper-dim);font-size:14.5px;margin:10px 0 0;padding-left:18px;}
+  .card li{margin-top:4px;}
+  .card .status{display:inline-block;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--teal);border:1px solid var(--line);padding:4px 10px;border-radius:2px;}
+  .card a.inline{color:var(--teal);text-decoration:none;border-bottom:1px solid transparent;}
+  .card a.inline:hover{border-color:var(--teal);}
 
-  /* EXPERIENCE */
-  .entry{
-    display:grid;grid-template-columns:150px 1fr;gap:24px;
-    padding:22px 0;border-top:1px solid var(--line);
-  }
+  /* Timeline entries */
+  .entry{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line);}
   .entry:first-of-type{border-top:none;}
   .entry .when{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--gold);padding-top:3px;}
   .entry h3{font-size:18px;font-weight:600;}
   .entry .org{color:var(--paper-dim);font-size:14px;margin-top:2px;}
   .entry p{color:var(--paper-dim);font-size:14.5px;margin:10px 0 0;}
 
-  /* SKILLS */
   .tag-grid{display:flex;flex-wrap:wrap;gap:10px;}
-  .tag{
-    font-family:'IBM Plex Mono',monospace;font-size:12.5px;
-    border:1px solid var(--line);padding:8px 14px;border-radius:2px;
-    color:var(--paper-dim);
-  }
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:12.5px;border:1px solid var(--line);padding:8px 14px;border-radius:2px;color:var(--paper-dim);}
+  .skill-group{margin-top:22px;}
+  .skill-group:first-child{margin-top:0;}
+  .skill-group .label{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-bottom:10px;}
 
-  /* PUBLICATIONS */
-  .pub{border-top:1px solid var(--line);padding:20px 0;}
-  .pub:first-of-type{border-top:none;}
-  .pub .title{font-size:16px;font-weight:500;}
-  .pub .meta{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--slate);margin-top:6px;}
-
-  footer{padding:60px 0 90px;}
+  footer{padding:60px 0 90px;scroll-margin-top:56px;}
   footer .contact-grid{display:flex;flex-wrap:wrap;gap:28px;margin-top:20px;}
-  footer .contact-grid a{
-    font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--teal);text-decoration:none;border-bottom:1px solid transparent;
-  }
+  footer .contact-grid a{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--teal);text-decoration:none;border-bottom:1px solid transparent;}
   footer .contact-grid a:hover{border-color:var(--teal);}
   footer .fine{color:var(--slate);font-size:12px;margin-top:50px;font-family:'IBM Plex Mono',monospace;}
 
-  @media (max-width:640px){
+  @media (max-width:700px){
+    nav.top ul{gap:16px;}
     .entry{grid-template-columns:1fr;gap:6px;}
     .wrap{padding:0 20px;}
-    header.hero{padding:60px 0 50px;}
+    header.hero{padding:56px 0 48px;}
+    .fig-row{grid-template-columns:1fr;}
+    .fig-arrow{transform:rotate(90deg);}
+    .fig-src{text-align:center;}
   }
 </style>
 </head>
 <body>
 
-<header class="hero">
+<nav class="top" aria-label="Sections">
   <div class="wrap">
-    <div class="eyebrow">Curriculum Vitae</div>
-    <h1>Nayab Elahi</h1>
-    <p class="role">Data analytics &amp; project management professional (Telenor Pakistan / PMCL Jazz) turned Information Systems researcher — studying how project risk constructs drift under contextual pressure.</p>
+    <a class="brand" href="#top">Nayab Elahi</a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
 
-    <svg class="drift-svg" viewBox="0 0 860 120" preserveAspectRatio="none">
-      <line x1="0" y1="60" x2="860" y2="60" stroke="#2A3742" stroke-width="1"/>
-      <path class="drift-path" d="M0,60 L260,60 C320,60 320,20 380,20 C460,20 480,95 560,95 C640,95 660,35 740,35 C790,35 810,60 860,60" />
-      <text x="10" y="100" class="drift-label">reported construct</text>
-      <text x="700" y="30" class="drift-label" fill="#C99A3C">observed drift</text>
-    </svg>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">Information Systems · NLP · Measurement</div>
+    <h1>Nayab Elahi</h1>
+    <p class="role">Data analytics and project management professional with 12 years in telecom (Telenor Pakistan, PMCL Jazz), applying to PhD programs in Information Systems. MS in Project Management, Gold Medal (GPA 3.93/4.0).</p>
+    <p class="question">Does a measure built from text still capture what people meant when that meaning is carried by grammar, or passes through machine translation?</p>
+
+    <div class="figure" role="img" aria-label="The Punjabi sentence mere tõ gilās ṭuṭṭ giā means 'I accidentally broke the glass', but a machine translation returned 'I broke the glass', losing the accidental meaning.">
+      <div class="fig-row">
+        <div class="fig-src" lang="pnb">میرے توں گلاس ٹُٹ گیا۔</div>
+        <div class="fig-arrow">→</div>
+        <div class="fig-out">
+          <div>MT: "I broke the glass" <span class="tag-lost">accidental</span></div>
+          <div class="tag-meant" style="margin-top:6px;">Meant: "I accidentally broke the glass"</div>
+        </div>
+      </div>
+      <p class="fig-cap">In Punjabi, <i>mere tõ gilās ṭuṭṭ giā</i> marks an accident through grammar alone: the postposition <i>tõ</i> ("from") with an intransitive verb. The translation sounds fluent but changes who seems responsible.</p>
+    </div>
 
     <div class="cta-row">
       <a class="btn btn-primary" href="Nayab_Elahi_CV.pdf" download>↓ Download CV (PDF)</a>
-      <a class="btn btn-ghost" href="#research">Research ↗</a>
-      <a class="btn btn-ghost" href="#contact">Contact</a>
+      <a class="btn btn-ghost" href="#research">Research</a>
+      <a class="btn btn-ghost" href="https://nayabelaahi.github.io/samosa/">SAMOSA ↗</a>
     </div>
   </div>
 </header>
 
 <section id="research">
   <div class="wrap">
-    <h2><span class="num">01</span>Research Focus</h2>
-    <p class="lede">Current manuscript, <em>Contextual Construct Drift</em>, examines construct validity in World Bank project reporting — testing whether overconfident language about unmet objectives emerges during implementation, or only appears in hindsight. Case analysis is grounded in ISRs, ICRs, and IEG reviews from the Punjab Skills Development project (P130193). The work draws on construct validity theory and the contingency theory of project risk, and speaks to work on context-naive LLM-based construct detection.</p>
-    <div class="tag-grid" style="margin-top:20px;">
-      <span class="tag">Data Science for Project &amp; Business Management</span>
-      <span class="tag">Computational Social Sciences for Project &amp; Business Management</span>
-      <span class="tag">NLP for Projects Report Analysis</span>
-      <span class="tag">Predictive Analytics &amp; Decision Analysis</span>
-      <span class="tag">Big Data &amp; AI in Risk / Resource Allocation</span>
+    <h2><span class="num">01</span>Research</h2>
+    <p class="lede">My research asks whether text-based measures of human behavior, including those built with natural language processing and large language models, still capture the intended concept when meaning is carried by grammar or passes through machine translation. It grew out of my work at Telenor, where customer complaints in Punjabi and Urdu had to be translated into English before anyone analyzed them.</p>
+
+    <div class="cards" style="margin-top:28px;">
+      <article class="card">
+        <div class="meta">2026 · Research design</div>
+        <h3>Grammar-Encoded Intentionality in Punjabi and Machine Translation</h3>
+        <p>Tests whether machine translation and text-based measures preserve meaning that Punjabi marks through grammar alone, and what is lost when organizations rely on machine-translated text.</p>
+        <ul>
+          <li>Identified Punjabi constructions that mark accidental action, intentional action and inability through verb form and the postposition <i>tõ</i>; designed a minimal-pair study in Shahmukhi script with native-speaker ratings as the benchmark.</li>
+          <li>Informal check: three native Pakistani Punjabi speakers, asked separately, all read the accidental construction as accidental; Google Translate and ChatGPT's first answer both dropped the accidental meaning.</li>
+        </ul>
+        <span class="status">Proposed PhD research</span>
+      </article>
+
+      <article class="card">
+        <div class="meta">2025 · Construct development</div>
+        <h3>Retroactive Equivalence Framing in Project Closure Reporting</h3>
+        <p>Defines and bounds a new construct: a closure report's claim that a materially different deliverable satisfies the original commitment, made after the gap is already known.</p>
+        <ul>
+          <li>Built a corpus of 50 World Bank Investment Project Financing projects in Pakistan closed since 2015, pairing each borrower completion report with the Independent Evaluation Group's review.</li>
+          <li>Differentiated the construct from six adjacent constructs, and ran a two-stage screen with an inductively built codebook: two confirmed cases and twelve near-miss categories serving as discriminant-validity evidence.</li>
+        </ul>
+        <span class="status">Manuscript in preparation</span>
+      </article>
+
+      <article class="card">
+        <div class="meta">2026 · Independent study</div>
+        <h3>How Trust in AI Is Measured</h3>
+        <p>Examines whether questionnaire items labeled as trust in AI measure the same construct.</p>
+        <ul>
+          <li>Built a corpus of 64 trust questionnaire items and a coding scheme for each item's construct level, valence, referent, action, context and time.</li>
+          <li>Two-coder pilot: agreement was low on referent (κ = .24) and context (κ = .00), identifying the coding-rule gaps to resolve before full coding.</li>
+        </ul>
+        <span class="status">In progress</span>
+      </article>
+
+      <article class="card">
+        <div class="meta">2021 – 2022 · MS thesis · Riphah International University</div>
+        <h3>Bending Without Breaking</h3>
+        <p>Examining the effects of social capital on individual resilience, project citizenship behavior, and project performance.</p>
+        <ul>
+          <li>Survey of 250 telecommunications project professionals; serial-mediation and moderation analysis in SPSS with Hayes' PROCESS macro.</li>
+          <li>Found partial serial mediation; the moderation hypothesis was not supported. Social resourcefulness and resilience correlated at r = .85, an overlap that started my interest in construct identity.</li>
+          <li>Presented at ICMBP-2024, the International Conference on Managing Businesses &amp; Projects, Riphah School of Business and Management, February 23–24, 2024.</li>
+        </ul>
+        <span class="status">Completed · Conference presentation</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2><span class="num">02</span>Projects</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="meta">2026 · Open educational resource</div>
+        <h3>SAMOSA: Script-Aware Multilingual Open Study Atlas</h3>
+        <p>A free, interactive portal for learning NLP, from tokenization to Transformers, LLMs, RAG and RLHF, with its interface and live demos in English, Urdu and Punjabi (Shahmukhi and Gurmukhi).</p>
+        <ul>
+          <li>Urdu/Shahmukhi script normalizer (Arabic look-alike letters, diacritics, digits), a step-by-step BPE trainer, and a cross-script comparison of tokenization cost.</li>
+        </ul>
+        <p><a class="inline" href="https://nayabelaahi.github.io/samosa/">nayabelaahi.github.io/samosa ↗</a> · <a class="inline" href="https://github.com/nayabelaahi/samosa">source code ↗</a></p>
+      </article>
+      <article class="card">
+        <div class="meta">Ongoing · Community</div>
+        <h3>NayabNexus</h3>
+        <p>A learning community where I teach colleagues data analytics, Python, project management and operational skills, and share these skills with women from under-resourced backgrounds.</p>
+      </article>
     </div>
   </div>
 </section>
 
 <section id="experience">
   <div class="wrap">
-    <h2><span class="num">02</span>Experience</h2>
+    <h2><span class="num">03</span>Experience</h2>
 
     <div class="entry">
-      <div class="when">2025 – Present</div>
+      <div class="when">Jun 2025 – Aug 2026</div>
       <div>
-        <h3>Expert Reporting &amp; Analysis</h3>
+        <h3>Expert, Reporting &amp; Analysis</h3>
         <div class="org">PMCL Jazz Pakistan</div>
-        <p>Developed and automated commission &amp; payout dashboards, improving reporting efficiency by 30% with real-time visibility into sales and revenue. Led end-to-end KPI and incentive management for nationwide B2B channels at 100% accuracy. Delivered data-driven insights that shaped sales strategy and incentive design.</p>
+        <p>Developed and automated commission and payout dashboards, improving reporting efficiency by 30% with real-time visibility into sales and revenue across national channels. Led end-to-end KPI and incentive management for nationwide B2B channels at 100% accuracy.</p>
       </div>
     </div>
 
     <div class="entry">
-      <div class="when">2019 – 2024</div>
+      <div class="when">Jun 2019 – Nov 2024</div>
       <div>
-        <h3>Asst. Manager Charging Products — Project Manager</h3>
+        <h3>Assistant Manager, Charging Products &amp; Project Manager</h3>
         <div class="org">Telenor Pakistan</div>
-        <p>Led a cross-functional team of 11 to streamline data collection, improving project risk-tracking efficiency by 90%. Built real-time dashboards for executive management to speed up decision-making on project performance and KPIs.</p>
+        <p>Led a cross-functional team of 11 to streamline data collection, improving project risk-tracking efficiency by 90%. Designed real-time executive dashboards for project performance and KPIs. In an additional data analysis and reporting role, built automated dashboards that improved reporting efficiency by 95%.</p>
       </div>
     </div>
 
     <div class="entry">
-      <div class="when">2019 – 2024</div>
-      <div>
-        <h3>Data Analysis &amp; Reporting (Additional Role)</h3>
-        <div class="org">Telenor Pakistan</div>
-        <p>Project analytics, reporting, and performance analysis; developed automated dashboards that improved reporting efficiency by 95%.</p>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">2018 – 2021</div>
+      <div class="when">May 2018 – Dec 2021</div>
       <div>
         <h3>Agile Product Manager</h3>
         <div class="org">Telenor Pakistan</div>
-        <p>Defined product strategy, roadmap, and priorities aligned to customer and business goals. Bridged business and technology teams through backlog management and agile ceremonies. Used data insights and market/customer research to enhance digital products and user experience.</p>
+        <p>Defined product strategy, roadmap and priorities for digital products, and bridged business and technology teams. Customer feedback in Punjabi, Urdu and other local languages had to be translated into English by hand: an early lesson in how text data shapes organizational decisions.</p>
       </div>
     </div>
 
     <div class="entry">
-      <div class="when">2015 – 2018</div>
+      <div class="when">Oct 2015 – Apr 2018</div>
       <div>
         <h3>Internet &amp; Devices Support / QA Officer</h3>
         <div class="org">Telenor Pakistan</div>
-        <p>Web and mobile application testing — test planning, case design and execution, API testing, and functional, sanity, and regression testing. Managed bug tracking and issue verification.</p>
+        <p>Web and mobile application testing (test planning, case design, functional, sanity, regression and API testing), issue tracking and verification, and customer complaint handling.</p>
       </div>
     </div>
 
@@ -218,7 +269,7 @@
       <div>
         <h3>Freelance &amp; Part-Time Roles</h3>
         <div class="org">Pakistan</div>
-        <p>Home tutoring, personal assistance, and front-desk management — supporting family income while building communication, organization, and multitasking skills across diverse client relationships.</p>
+        <p>Home tutoring, receptionist, sales assistant and call center work, supporting family income while studying.</p>
       </div>
     </div>
   </div>
@@ -226,106 +277,83 @@
 
 <section id="education">
   <div class="wrap">
-    <h2><span class="num">03</span>Education</h2>
+    <h2><span class="num">04</span>Education</h2>
     <div class="entry">
       <div class="when">2023</div>
       <div>
         <h3>MS, Project Management</h3>
-        <div class="org">Riphah International University — GPA 4 · Gold Medal, highest GPA (3.93) in program</div>
-        <p>Thesis: <em>Bending Without Breaking — Impact of Resilience on Project Management.</em> Quantitative, survey-based study using regression and hypothesis testing to assess how individual and organizational resilience shape project outcomes under uncertainty. Findings confirmed resilience significantly improves adaptability, risk management, and project performance. Tools: SPSS, MS Excel.</p>
+        <div class="org">Riphah International University · GPA 3.93/4.0 · Gold Medal (highest GPA) · Merit scholarship, all semesters</div>
       </div>
     </div>
     <div class="entry">
       <div class="when">2013</div>
-      <div>
-        <h3>MBA</h3>
-        <div class="org">Virtual University of Pakistan</div>
-      </div>
+      <div><h3>MBA</h3><div class="org">Virtual University of Pakistan</div></div>
     </div>
     <div class="entry">
       <div class="when">2005</div>
-      <div>
-        <h3>BSc</h3>
-        <div class="org">University of the Punjab</div>
-      </div>
+      <div><h3>BSc</h3><div class="org">University of the Punjab</div></div>
     </div>
     <div class="entry">
-      <div class="when">Cert.</div>
-      <div>
-        <h3>Affiliate Financial Accountant (AFA)</h3>
-        <div class="org">Institute of Cost &amp; Management Accountants of Pakistan (ICMAP)</div>
+      <div class="when">2016</div>
+      <div><h3>Affiliate Financial Accountant (AFA)</h3><div class="org">Institute of Cost &amp; Management Accountants of Pakistan (ICMAP)</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2><span class="num">05</span>Skills</h2>
+    <div class="skill-group">
+      <div class="label">Research methods</div>
+      <div class="tag-grid">
+        <span class="tag">Survey design</span><span class="tag">Codebook development</span><span class="tag">Inter-rater reliability</span><span class="tag">Regression &amp; mediation (SPSS, PROCESS)</span><span class="tag">Hypothesis testing</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="label">NLP &amp; text analysis</div>
+      <div class="tag-grid">
+        <span class="tag">NLTK</span><span class="tag">sentence-transformers</span><span class="tag">Urdu/Shahmukhi script normalization</span><span class="tag">Subword tokenization (BPE, WordPiece)</span><span class="tag">PDF text extraction</span><span class="tag">LLM prompt design</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="label">Data &amp; tools</div>
+      <div class="tag-grid">
+        <span class="tag">Python (pandas, NumPy, scikit-learn)</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">MS Excel</span><span class="tag">Jupyter</span><span class="tag">VS Code</span><span class="tag">HTML / JavaScript</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="label">Languages</div>
+      <div class="tag-grid">
+        <span class="tag">Punjabi (native; Shahmukhi)</span><span class="tag">Urdu</span><span class="tag">English</span>
       </div>
     </div>
   </div>
 </section>
 
-<section id="skills-tech">
+<section id="awards">
   <div class="wrap">
-    <h2><span class="num">04</span>Technical Skills</h2>
+    <h2><span class="num">06</span>Awards &amp; Service</h2>
     <div class="tag-grid">
-      <span class="tag">SQL</span>
-      <span class="tag">Natural Language Processing (NLP)</span>
-      <span class="tag">Python</span>
-      <span class="tag">Power BI</span>
-      <span class="tag">MS Excel</span>
-      <span class="tag">Tableau</span>
-      <span class="tag">Jupyter Notebook</span>
-      <span class="tag">VS Code</span>
-      <span class="tag">Data Visualization</span>
-      <span class="tag">Forecasting</span>
-      <span class="tag">Reporting Automation</span>
-    </div>
-  </div>
-</section>
-
-<section id="publications">
-  <div class="wrap">
-    <h2><span class="num">05</span>Conference &amp; Publications</h2>
-    <div class="pub">
-      <div class="title">ICMBP-2024 — International Conference on Managing Businesses &amp; Projects</div>
-      <div class="meta">Feb 23–24, 2024 · Riphah School of Business and Management · Theme: Equity &amp; Sustainability</div>
-      <p style="color:var(--paper-dim);font-size:14px;margin-top:8px;">Presented: <em>Bending Without Breaking — Examining the Effects of Social Capital on Individual Resilience, Project Citizenship Behavior, and Project Performance.</em></p>
-    </div>
-    <div class="pub">
-      <div class="title">Retroactive Equivalence Framing: A Closure-Stage Construct in Project Governance Reporting (in preparation, MISQ-targeted)</div>
-      <div class="meta">World Bank Pakistan case analysis · construct validity theory · contingency theory of project risk</div>
-    </div>
-    <div class="pub">
-      <div class="title">Impact of AI on Project Management — Literature Review</div>
-      <div class="meta">Independent research / writing (Working)</div>
-    </div>
-  </div>
-</section>
-
-<section id="achievements">
-  <div class="wrap">
-    <h2><span class="num">06</span>Certificates &amp; Achievements</h2>
-    <div class="tag-grid">
+      <span class="tag">Gold Medal, MS Project Management, Riphah</span>
+      <span class="tag">Merit Scholarship, RSBM Riphah, 2020–2022</span>
+      <span class="tag">High Flyer Award, Telenor Pakistan, Q4 2022</span>
+      <span class="tag">Go Getter Award, Telenor Pakistan (Q1 &amp; Q2 2020, Q3 2021)</span>
       <span class="tag">Google Data Analytics Certificate</span>
       <span class="tag">Google Project Management Certificate</span>
-      <span class="tag">High Flyer Award — Telenor Pakistan, Q4 2022</span>
-      <span class="tag">Go Getter Award — Telenor Pakistan (Q1 &amp; Q2 2020, Q3 2021)</span>
-      <span class="tag">Merit-Based Scholarship, RSBM Riphah, 2020–2022</span>
     </div>
-  </div>
-</section>
-
-<section id="memberships">
-  <div class="wrap">
-    <h2><span class="num">07</span>Memberships &amp; Extracurricular</h2>
-    <p class="lede">Member, Institute of Cost &amp; Management Accountants of Pakistan (AFA–ICMAP). Volunteer, COVID-19 Support Club (2019–2023) — coordinated relief funds for children's education and food support. Competitive debater at school and undergraduate level; badminton player with local tournament wins.</p>
+    <p class="lede" style="margin-top:22px;">Volunteer, COVID-19 Support Club (2019–2023): collected, managed and distributed funds for children's education and food support. Competitive debater at school and undergraduate level, with multiple regional awards.</p>
   </div>
 </section>
 
 <footer id="contact">
   <div class="wrap">
-    <h2><span class="num">08</span>Contact</h2>
+    <h2><span class="num">07</span>Contact</h2>
     <div class="contact-grid">
-      <a href="mailto:Nayab.elaahi@gmail.com">Nayab.elaahi@gmail.com</a>
-      <a href="https://nayabelahi.github.io">nayabelaahi.github.io/</a>
+      <a href="mailto:nayab.elaahi@gmail.com">nayab.elaahi@gmail.com</a>
       <a href="https://www.linkedin.com/in/nayabelahi/">linkedin.com/in/nayabelahi</a>
+      <a href="https://github.com/nayabelaahi">github.com/nayabelaahi</a>
     </div>
-    <div class="fine">Lahore, Pakistan · References available on request · Last updated August 2026</div>
+    <div class="fine">Lahore, Pakistan · Last updated December 2026</div>
   </div>
 </footer>
 
